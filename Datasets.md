@@ -25,3 +25,5 @@ The following items are part of our list of tools:
 - [Clinical Covariates Manager](https://github.com/BreastScreening/clinical-covariates-manager)
 
 - [Clinical Covariates Filler](https://github.com/BreastScreening/clinical-covariates-filler)
+
+- [Finders Datasets](https://github.com/BreastScreening/finders-datasets)
