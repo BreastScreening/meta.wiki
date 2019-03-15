@@ -12,6 +12,8 @@ The following items are part of our list of non-curated datasets:
 
 - [Non-Curated Breast Cancer Multi-Classifier Co-Variables Dataset](https://github.com/BreastScreening/dataset-mc)
 
+- [Non-Curated Breast Cancer "mamo_patients" Spread Sheet Dataset](https://github.com/BreastScreening/dataset-mamo-patients)
+
 # List of Tools
 
 The following items are part of our list of tools:
