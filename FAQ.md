@@ -10,6 +10,8 @@ Our FAQs are that nifty sections of our projects where we will find answers to r
 
 # Project
 
+The purpose of this section is to provide answers regarding several aspects of the [BreastScreening](https://github.com/BreastScreening) project. A project that is highly contributed by both [MIDA](https://github.com/mida-project) and [MIMBCD-UI](https://github.com/MIMBCD-UI) projects. The project is part of the work done between [SIPg](http://sipg.isr.tecnico.ulisboa.pt/), an [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) group, and [University of Adelaide](https://www.adelaide.edu.au/). [ISR-Lisboa](http://welcome.isr.tecnico.ulisboa.pt/) is one of the [Associate Laboratories](https://tecnico.ulisboa.pt/en/research-and-innovation/rd/associate-laboratories/) from [IST](http://tecnico.ulisboa.pt/) at [ULisboa](https://www.ulisboa.pt/).
+
 ## Datasets
 
 <img src="https://cdn-images-1.medium.com/max/882/1*VROTOsuunhXdUv1Kla7_yA.png" width="100%" />
@@ -18,4 +20,4 @@ More questions about our *datasets* and potential use of it can be found [here](
 
 ### How to cross information between the several *datasets* of the project?
 
-To anwser this, you need to follow the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. From there, you can jump for the [Technical](https://github.com/BreastScreening/finders-datasets/wiki/Technical) section of the repository's [Wiki](https://github.com/BreastScreening/finders-datasets/wiki).
+To answer this, you need to follow the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. From there, you can jump for the [Technical](https://github.com/BreastScreening/finders-datasets/wiki/Technical) section of the repository's [Wiki](https://github.com/BreastScreening/finders-datasets/wiki).
