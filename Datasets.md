@@ -14,6 +14,12 @@ The following items are part of our list of non-curated datasets:
 
 - [Non-Curated Breast Cancer "mamo_patients" Spread Sheet Dataset](https://github.com/BreastScreening/dataset-mamo-patients)
 
+# List of Curated Datasets
+
+The following items are part of our list of curated datasets:
+
+- [Curated DICOM Images Dataset](https://github.com/BreastScreening/dataset-dicom-images)
+
 # List of Tools
 
 The following items are part of our list of tools:
