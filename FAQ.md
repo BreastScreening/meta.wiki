@@ -20,4 +20,4 @@ More questions about our *datasets* and potential use of it can be found [here](
 
 ### How to cross information between the several *datasets* of the project?
 
-To answer this, you need to follow the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. From there, you can jump for the [Technical](https://github.com/BreastScreening/finders-datasets/wiki/Technical) section of the repository's [Wiki](https://github.com/BreastScreening/finders-datasets/wiki).
+To answer this, you need to follow the [`finders-datasets`](https://github.com/BreastScreening/finders-datasets) repository. From there, you can jump for the [Technical](https://github.com/BreastScreening/finders-datasets/wiki/Technical) page at the [Finders](https://github.com/BreastScreening/finders-datasets/wiki/Technical#finders-) section of the repository's [Wiki](https://github.com/BreastScreening/finders-datasets/wiki).
