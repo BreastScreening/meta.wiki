@@ -14,6 +14,8 @@ The purpose of this section is to provide answers regarding several aspects of t
 
 ## Medical Imaging
 
+Below, we will find answers to all of your Medical Imaging (MI) questions. Bookmark this page and check back often, as it is updated with new questions.
+
 ### Breast Cancer
 
 In this section, we present a more detailed Frequently Asked Questions (FAQ) regarding the important context of the Breast Cancer across our projects. Understanding Breast Cancer variables is important to our project since the answers to it will cover the respective domain scope of the project.
