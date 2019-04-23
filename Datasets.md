@@ -20,6 +20,10 @@ The following items are part of our list of curated datasets:
 
 - [Curated DICOM Images Dataset](https://github.com/BreastScreening/dataset-dicom-images)
 
+# List of Classifications
+
+- [Basic Classification Dataset Results](https://github.com/mida-project/dataset-basic-classification)
+
 # List of Tools
 
 The following items are part of our list of tools:
